@@ -1,0 +1,12 @@
+# Frontend
+Front_End/node_modules/
+Front_End/dist/
+
+# Backend
+Back-End/target/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
