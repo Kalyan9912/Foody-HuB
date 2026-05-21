@@ -1,1 +1,11 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
 
+.food-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 40px;
+}
