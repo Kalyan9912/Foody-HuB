@@ -1,12 +1,48 @@
 import Navbar from '../components/Navbar/Navbar'
+import Hero from '../components/Hero/Hero'
+import FoodCard from '../components/FoodCard/FoodCard'
+import Footer from '../components/Footer/Footer'
 
 function Home() {
+
+  const foods = [
+    {
+      name: "Burger",
+      image: "/images/burger.jpg",
+      price: "$12"
+    },
+    {
+      name: "Pizza",
+      image: "/images/pizza.jpg",
+      price: "$15"
+    },
+    {
+      name: "Biryani",
+      image: "/images/biryani.jpg",
+      price: "$18"
+    }
+  ]
 
   return (
     <>
       <Navbar />
 
-      <h1>Welcome To FoodieHub</h1>
+      <Hero />
+
+      <div className="food-container">
+
+        {
+          foods.map((food, index) => (
+            <FoodCard
+              key={index}
+              food={food}
+            />
+          ))
+        }
+
+      </div>
+
+      <Footer />
     </>
   )
 }
